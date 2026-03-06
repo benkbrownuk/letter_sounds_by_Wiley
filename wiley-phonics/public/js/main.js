@@ -4,6 +4,23 @@ let cvcData = [];
 
 const app = document.getElementById("app");
 
+// Diagnostic: Check if backend is reachable
+async function checkBackendStatus() {
+  try {
+    const res = await fetch("http://localhost:8080/api/auth/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ username: "test", password: "test" })
+    });
+    console.log("Backend is reachable. Status:", res.status);
+  } catch (err) {
+    console.warn("Backend unreachable:", err.message);
+  }
+}
+
+// Check backend on page load
+checkBackendStatus();
+
 function renderLogin() {
   app.innerHTML = `
     <div class="card">
@@ -34,7 +51,9 @@ async function handleRegister() {
     alert("Enter username and password.");
     return;
   }
+  console.log("Attempting to register:", { username, grade });
   const res = await apiPost("/auth/register", { username, password, grade });
+  console.log("Registration response:", res);
   if (res.error) {
     alert(res.error);
     return;
@@ -50,7 +69,9 @@ async function handleLogin() {
     alert("Enter username and password.");
     return;
   }
+  console.log("Attempting to login:", { username });
   const res = await apiPost("/auth/login", { username, password });
+  console.log("Login response:", res);
   if (res.error) {
     alert(res.error);
     return;

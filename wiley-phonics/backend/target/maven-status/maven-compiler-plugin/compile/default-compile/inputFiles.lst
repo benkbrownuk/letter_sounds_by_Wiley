@@ -1,0 +1,9 @@
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/repository/UserRepository.java
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/model/Progress.java
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/WileyPhonicsApplication.java
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/controller/AuthController.java
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/repository/ProgressRepository.java
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/service/ReportService.java
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/controller/ReportController.java
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/service/UserService.java
+/workspaces/letter_sounds_by_Wiley/wiley-phonics/backend/src/main/java/com/wiley/phonics/model/User.java
