@@ -1,0 +1,162 @@
+[
+  {
+    "word": "lat",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/lat_seg.mp3",
+    "audio_blended": "audio/nonsense/lat_blend.mp3"
+  },
+  {
+    "word": "mep",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/mep_seg.mp3",
+    "audio_blended": "audio/nonsense/mep_blend.mp3"
+  },
+  {
+    "word": "bim",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/bim_seg.mp3",
+    "audio_blended": "audio/nonsense/bim_blend.mp3"
+  },
+  {
+    "word": "dop",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/dop_seg.mp3",
+    "audio_blended": "audio/nonsense/dop_blend.mp3"
+  },
+  {
+    "word": "feg",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/feg_seg.mp3",
+    "audio_blended": "audio/nonsense/feg_blend.mp3"
+  },
+  {
+    "word": "gib",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/gib_seg.mp3",
+    "audio_blended": "audio/nonsense/gib_blend.mp3"
+  },
+  {
+    "word": "jot",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/jot_seg.mp3",
+    "audio_blended": "audio/nonsense/jot_blend.mp3"
+  },
+  {
+    "word": "kep",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/kep_seg.mp3",
+    "audio_blended": "audio/nonsense/kep_blend.mp3"
+  },
+  {
+    "word": "lig",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/lig_seg.mp3",
+    "audio_blended": "audio/nonsense/lig_blend.mp3"
+  },
+  {
+    "word": "neb",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/neb_seg.mp3",
+    "audio_blended": "audio/nonsense/neb_blend.mp3"
+  },
+  {
+    "word": "piv",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/piv_seg.mp3",
+    "audio_blended": "audio/nonsense/piv_blend.mp3"
+  },
+  {
+    "word": "rav",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/rav_seg.mp3",
+    "audio_blended": "audio/nonsense/rav_blend.mp3"
+  },
+  {
+    "word": "sip",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/sip_seg.mp3",
+    "audio_blended": "audio/nonsense/sip_blend.mp3"
+  },
+  {
+    "word": "taw",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/taw_seg.mp3",
+    "audio_blended": "audio/nonsense/taw_blend.mp3"
+  },
+  {
+    "word": "vog",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/vog_seg.mp3",
+    "audio_blended": "audio/nonsense/vog_blend.mp3"
+  },
+  {
+    "word": "wup",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/wup_seg.mp3",
+    "audio_blended": "audio/nonsense/wup_blend.mp3"
+  },
+  {
+    "word": "yab",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/yab_seg.mp3",
+    "audio_blended": "audio/nonsense/yab_blend.mp3"
+  },
+  {
+    "word": "zek",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/zek_seg.mp3",
+    "audio_blended": "audio/nonsense/zek_blend.mp3"
+  },
+  {
+    "word": "cib",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/cib_seg.mp3",
+    "audio_blended": "audio/nonsense/cib_blend.mp3"
+  },
+  {
+    "word": "hof",
+    "type": "nwf_cvc",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/nonsense/hof_seg.mp3",
+    "audio_blended": "audio/nonsense/hof_blend.mp3"
+  }
+]

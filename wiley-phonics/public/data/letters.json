@@ -1,0 +1,262 @@
+[
+  {
+    "id": "a",
+    "letter": "A",
+    "lower": "a",
+    "type": "vowel",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/a_name.mp3",
+    "audio_sound": "audio/letters/a_sound.mp3"
+  },
+  {
+    "id": "b",
+    "letter": "B",
+    "lower": "b",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/b_name.mp3",
+    "audio_sound": "audio/letters/b_sound.mp3"
+  },
+  {
+    "id": "c",
+    "letter": "C",
+    "lower": "c",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/c_name.mp3",
+    "audio_sound": "audio/letters/c_sound.mp3"
+  },
+  {
+    "id": "d",
+    "letter": "D",
+    "lower": "d",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/d_name.mp3",
+    "audio_sound": "audio/letters/d_sound.mp3"
+  },
+  {
+    "id": "e",
+    "letter": "E",
+    "lower": "e",
+    "type": "vowel",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/e_name.mp3",
+    "audio_sound": "audio/letters/e_sound.mp3"
+  },
+  {
+    "id": "f",
+    "letter": "F",
+    "lower": "f",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/f_name.mp3",
+    "audio_sound": "audio/letters/f_sound.mp3"
+  },
+  {
+    "id": "g",
+    "letter": "G",
+    "lower": "g",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/g_name.mp3",
+    "audio_sound": "audio/letters/g_sound.mp3"
+  },
+  {
+    "id": "h",
+    "letter": "H",
+    "lower": "h",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/h_name.mp3",
+    "audio_sound": "audio/letters/h_sound.mp3"
+  },
+  {
+    "id": "i",
+    "letter": "I",
+    "lower": "i",
+    "type": "vowel",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/i_name.mp3",
+    "audio_sound": "audio/letters/i_sound.mp3"
+  },
+  {
+    "id": "j",
+    "letter": "J",
+    "lower": "j",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/j_name.mp3",
+    "audio_sound": "audio/letters/j_sound.mp3"
+  },
+  {
+    "id": "k",
+    "letter": "K",
+    "lower": "k",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/k_name.mp3",
+    "audio_sound": "audio/letters/k_sound.mp3"
+  },
+  {
+    "id": "l",
+    "letter": "L",
+    "lower": "l",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/l_name.mp3",
+    "audio_sound": "audio/letters/l_sound.mp3"
+  },
+  {
+    "id": "m",
+    "letter": "M",
+    "lower": "m",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/m_name.mp3",
+    "audio_sound": "audio/letters/m_sound.mp3"
+  },
+  {
+    "id": "n",
+    "letter": "N",
+    "lower": "n",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/n_name.mp3",
+    "audio_sound": "audio/letters/n_sound.mp3"
+  },
+  {
+    "id": "o",
+    "letter": "O",
+    "lower": "o",
+    "type": "vowel",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/o_name.mp3",
+    "audio_sound": "audio/letters/o_sound.mp3"
+  },
+  {
+    "id": "p",
+    "letter": "P",
+    "lower": "p",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/p_name.mp3",
+    "audio_sound": "audio/letters/p_sound.mp3"
+  },
+  {
+    "id": "q",
+    "letter": "Q",
+    "lower": "q",
+    "type": "consonant",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_name": "audio/letters/q_name.mp3",
+    "audio_sound": "audio/letters/q_sound.mp3"
+  },
+  {
+    "id": "r",
+    "letter": "R",
+    "lower": "r",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/r_name.mp3",
+    "audio_sound": "audio/letters/r_sound.mp3"
+  },
+  {
+    "id": "s",
+    "letter": "S",
+    "lower": "s",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/s_name.mp3",
+    "audio_sound": "audio/letters/s_sound.mp3"
+  },
+  {
+    "id": "t",
+    "letter": "T",
+    "lower": "t",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/t_name.mp3",
+    "audio_sound": "audio/letters/t_sound.mp3"
+  },
+  {
+    "id": "u",
+    "letter": "U",
+    "lower": "u",
+    "type": "vowel",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/u_name.mp3",
+    "audio_sound": "audio/letters/u_sound.mp3"
+  },
+  {
+    "id": "v",
+    "letter": "V",
+    "lower": "v",
+    "type": "consonant",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_name": "audio/letters/v_name.mp3",
+    "audio_sound": "audio/letters/v_sound.mp3"
+  },
+  {
+    "id": "w",
+    "letter": "W",
+    "lower": "w",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/w_name.mp3",
+    "audio_sound": "audio/letters/w_sound.mp3"
+  },
+  {
+    "id": "x",
+    "letter": "X",
+    "lower": "x",
+    "type": "consonant",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_name": "audio/letters/x_name.mp3",
+    "audio_sound": "audio/letters/x_sound.mp3"
+  },
+  {
+    "id": "y",
+    "letter": "Y",
+    "lower": "y",
+    "type": "consonant",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_name": "audio/letters/y_name.mp3",
+    "audio_sound": "audio/letters/y_sound.mp3"
+  },
+  {
+    "id": "z",
+    "letter": "Z",
+    "lower": "z",
+    "type": "consonant",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_name": "audio/letters/z_name.mp3",
+    "audio_sound": "audio/letters/z_sound.mp3"
+  }
+]

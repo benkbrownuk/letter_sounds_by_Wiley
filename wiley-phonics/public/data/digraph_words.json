@@ -1,0 +1,242 @@
+[
+  {
+    "word": "ship",
+    "pattern": "sh",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/ship_seg.mp3",
+    "audio_blended": "audio/words/ship_blend.mp3",
+    "image": "images/ship.png"
+  },
+  {
+    "word": "phone",
+    "pattern": "ph",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "3",
+    "audio_segmented": "audio/words/phone_seg.mp3",
+    "audio_blended": "audio/words/phone_blend.mp3",
+    "image": "images/phone.png"
+  },
+  {
+    "word": "chat",
+    "pattern": "ch",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/chat_seg.mp3",
+    "audio_blended": "audio/words/chat_blend.mp3",
+    "image": "images/chat.png"
+  },
+  {
+    "word": "chin",
+    "pattern": "ch",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/chin_seg.mp3",
+    "audio_blended": "audio/words/chin_blend.mp3",
+    "image": "images/chin.png"
+  },
+  {
+    "word": "chop",
+    "pattern": "ch",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/chop_seg.mp3",
+    "audio_blended": "audio/words/chop_blend.mp3",
+    "image": "images/chop.png"
+  },
+  {
+    "word": "shop",
+    "pattern": "sh",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/shop_seg.mp3",
+    "audio_blended": "audio/words/shop_blend.mp3",
+    "image": "images/shop.png"
+  },
+  {
+    "word": "shut",
+    "pattern": "sh",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/shut_seg.mp3",
+    "audio_blended": "audio/words/shut_blend.mp3",
+    "image": "images/shut.png"
+  },
+  {
+    "word": "that",
+    "pattern": "th",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/that_seg.mp3",
+    "audio_blended": "audio/words/that_blend.mp3",
+    "image": "images/that.png"
+  },
+  {
+    "word": "this",
+    "pattern": "th",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/this_seg.mp3",
+    "audio_blended": "audio/words/this_blend.mp3",
+    "image": "images/this.png"
+  },
+  {
+    "word": "them",
+    "pattern": "th",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/them_seg.mp3",
+    "audio_blended": "audio/words/them_blend.mp3",
+    "image": "images/them.png"
+  },
+  {
+    "word": "think",
+    "pattern": "th",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/think_seg.mp3",
+    "audio_blended": "audio/words/think_blend.mp3",
+    "image": "images/think.png"
+  },
+  {
+    "word": "whale",
+    "pattern": "wh",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/whale_seg.mp3",
+    "audio_blended": "audio/words/whale_blend.mp3",
+    "image": "images/whale.png"
+  },
+  {
+    "word": "what",
+    "pattern": "wh",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/what_seg.mp3",
+    "audio_blended": "audio/words/what_blend.mp3",
+    "image": "images/what.png"
+  },
+  {
+    "word": "when",
+    "pattern": "wh",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/when_seg.mp3",
+    "audio_blended": "audio/words/when_blend.mp3",
+    "image": "images/when.png"
+  },
+  {
+    "word": "where",
+    "pattern": "wh",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/where_seg.mp3",
+    "audio_blended": "audio/words/where_blend.mp3",
+    "image": "images/where.png"
+  },
+  {
+    "word": "sing",
+    "pattern": "ng",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/sing_seg.mp3",
+    "audio_blended": "audio/words/sing_blend.mp3",
+    "image": "images/sing.png"
+  },
+  {
+    "word": "ring",
+    "pattern": "ng",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/ring_seg.mp3",
+    "audio_blended": "audio/words/ring_blend.mp3",
+    "image": "images/ring.png"
+  },
+  {
+    "word": "king",
+    "pattern": "ng",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/king_seg.mp3",
+    "audio_blended": "audio/words/king_blend.mp3",
+    "image": "images/king.png"
+  },
+  {
+    "word": "thing",
+    "pattern": "ng",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/thing_seg.mp3",
+    "audio_blended": "audio/words/thing_blend.mp3",
+    "image": "images/thing.png"
+  },
+  {
+    "word": "back",
+    "pattern": "ck",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/back_seg.mp3",
+    "audio_blended": "audio/words/back_blend.mp3",
+    "image": "images/back.png"
+  },
+  {
+    "word": "duck",
+    "pattern": "ck",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/duck_seg.mp3",
+    "audio_blended": "audio/words/duck_blend.mp3",
+    "image": "images/duck.png"
+  },
+  {
+    "word": "kick",
+    "pattern": "ck",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/kick_seg.mp3",
+    "audio_blended": "audio/words/kick_blend.mp3",
+    "image": "images/kick.png"
+  },
+  {
+    "word": "lock",
+    "pattern": "ck",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/lock_seg.mp3",
+    "audio_blended": "audio/words/lock_blend.mp3",
+    "image": "images/lock.png"
+  },
+  {
+    "word": "pack",
+    "pattern": "ck",
+    "type": "digraph",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_segmented": "audio/words/pack_seg.mp3",
+    "audio_blended": "audio/words/pack_blend.mp3",
+    "image": "images/pack.png"
+  }
+]

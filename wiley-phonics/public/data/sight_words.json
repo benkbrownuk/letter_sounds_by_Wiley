@@ -1,0 +1,177 @@
+[
+  {
+    "word": "the",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/the.mp3"
+  },
+  {
+    "word": "said",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "3",
+    "audio_blended": "audio/sight/said.mp3"
+  },
+  {
+    "word": "and",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/and.mp3"
+  },
+  {
+    "word": "a",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/a.mp3"
+  },
+  {
+    "word": "to",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/to.mp3"
+  },
+  {
+    "word": "is",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/is.mp3"
+  },
+  {
+    "word": "in",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/in.mp3"
+  },
+  {
+    "word": "that",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/that.mp3"
+  },
+  {
+    "word": "it",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/it.mp3"
+  },
+  {
+    "word": "of",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/of.mp3"
+  },
+  {
+    "word": "was",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/was.mp3"
+  },
+  {
+    "word": "are",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/are.mp3"
+  },
+  {
+    "word": "be",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/be.mp3"
+  },
+  {
+    "word": "you",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/you.mp3"
+  },
+  {
+    "word": "for",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/for.mp3"
+  },
+  {
+    "word": "not",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/not.mp3"
+  },
+  {
+    "word": "on",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/on.mp3"
+  },
+  {
+    "word": "at",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/at.mp3"
+  },
+  {
+    "word": "this",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/this.mp3"
+  },
+  {
+    "word": "by",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/by.mp3"
+  },
+  {
+    "word": "from",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/from.mp3"
+  },
+  {
+    "word": "have",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/have.mp3"
+  },
+  {
+    "word": "do",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/do.mp3"
+  },
+  {
+    "word": "what",
+    "type": "tricky",
+    "grade_min": "1",
+    "grade_max": "2",
+    "audio_blended": "audio/sight/what.mp3"
+  },
+  {
+    "word": "one",
+    "type": "tricky",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_blended": "audio/sight/one.mp3"
+  }
+]

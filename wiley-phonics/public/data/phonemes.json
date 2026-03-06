@@ -1,0 +1,12 @@
+{
+  "short_vowels": ["short_a", "short_e", "short_i", "short_o", "short_u"],
+  "long_vowels": ["long_a", "long_e", "long_i", "long_o", "long_u"],
+  "consonants": ["b","c","d","f","g","h","j","k","l","m","n","p","q","r","s","t","v","w","x","y","z"],
+  "digraphs": ["ch","sh","th_voiced","th_unvoiced","ph","wh","ck","ng","nk"],
+  "blends": ["bl","cl","fl","gl","pl","sl","br","cr","dr","fr","gr","pr","tr","sc","sk","sm","sn","sp","st","sw"],
+  "vowel_teams": ["ai","ay","ea","ee","ie","oa","oe","ue","ui","oo_short","oo_long"],
+  "r_controlled": ["ar","er","ir","or","ur"],
+  "diphthongs": ["oi","oy","ou","ow"],
+  "special_endings": ["tch","dge","tion","sion"],
+  "advanced": ["schwa","soft_c","soft_g","qu","x_ks","x_gz"]
+}

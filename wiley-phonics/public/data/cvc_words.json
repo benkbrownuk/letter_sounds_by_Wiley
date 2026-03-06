@@ -1,0 +1,227 @@
+[
+  {
+    "word": "cat",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/cat_seg.mp3",
+    "audio_blended": "audio/words/cat_blend.mp3",
+    "image": "images/cat.png"
+  },
+  {
+    "word": "dog",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/dog_seg.mp3",
+    "audio_blended": "audio/words/dog_blend.mp3",
+    "image": "images/dog.png"
+  },
+  {
+    "word": "bat",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/bat_seg.mp3",
+    "audio_blended": "audio/words/bat_blend.mp3",
+    "image": "images/bat.png"
+  },
+  {
+    "word": "hat",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/hat_seg.mp3",
+    "audio_blended": "audio/words/hat_blend.mp3",
+    "image": "images/hat.png"
+  },
+  {
+    "word": "mat",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/mat_seg.mp3",
+    "audio_blended": "audio/words/mat_blend.mp3",
+    "image": "images/mat.png"
+  },
+  {
+    "word": "rat",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/rat_seg.mp3",
+    "audio_blended": "audio/words/rat_blend.mp3",
+    "image": "images/rat.png"
+  },
+  {
+    "word": "sat",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/sat_seg.mp3",
+    "audio_blended": "audio/words/sat_blend.mp3",
+    "image": "images/sat.png"
+  },
+  {
+    "word": "bed",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/bed_seg.mp3",
+    "audio_blended": "audio/words/bed_blend.mp3",
+    "image": "images/bed.png"
+  },
+  {
+    "word": "red",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/red_seg.mp3",
+    "audio_blended": "audio/words/red_blend.mp3",
+    "image": "images/red.png"
+  },
+  {
+    "word": "fed",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/fed_seg.mp3",
+    "audio_blended": "audio/words/fed_blend.mp3",
+    "image": "images/fed.png"
+  },
+  {
+    "word": "bit",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/bit_seg.mp3",
+    "audio_blended": "audio/words/bit_blend.mp3",
+    "image": "images/bit.png"
+  },
+  {
+    "word": "fit",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/fit_seg.mp3",
+    "audio_blended": "audio/words/fit_blend.mp3",
+    "image": "images/fit.png"
+  },
+  {
+    "word": "hit",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/hit_seg.mp3",
+    "audio_blended": "audio/words/hit_blend.mp3",
+    "image": "images/hit.png"
+  },
+  {
+    "word": "sit",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/sit_seg.mp3",
+    "audio_blended": "audio/words/sit_blend.mp3",
+    "image": "images/sit.png"
+  },
+  {
+    "word": "got",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/got_seg.mp3",
+    "audio_blended": "audio/words/got_blend.mp3",
+    "image": "images/got.png"
+  },
+  {
+    "word": "hot",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/hot_seg.mp3",
+    "audio_blended": "audio/words/hot_blend.mp3",
+    "image": "images/hot.png"
+  },
+  {
+    "word": "lot",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/lot_seg.mp3",
+    "audio_blended": "audio/words/lot_blend.mp3",
+    "image": "images/lot.png"
+  },
+  {
+    "word": "pot",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/pot_seg.mp3",
+    "audio_blended": "audio/words/pot_blend.mp3",
+    "image": "images/pot.png"
+  },
+  {
+    "word": "cut",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/cut_seg.mp3",
+    "audio_blended": "audio/words/cut_blend.mp3",
+    "image": "images/cut.png"
+  },
+  {
+    "word": "but",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/but_seg.mp3",
+    "audio_blended": "audio/words/but_blend.mp3",
+    "image": "images/but.png"
+  },
+  {
+    "word": "hut",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/hut_seg.mp3",
+    "audio_blended": "audio/words/hut_blend.mp3",
+    "image": "images/hut.png"
+  },
+  {
+    "word": "nut",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/nut_seg.mp3",
+    "audio_blended": "audio/words/nut_blend.mp3",
+    "image": "images/nut.png"
+  },
+  {
+    "word": "run",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/run_seg.mp3",
+    "audio_blended": "audio/words/run_blend.mp3",
+    "image": "images/run.png"
+  },
+  {
+    "word": "sun",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/sun_seg.mp3",
+    "audio_blended": "audio/words/sun_blend.mp3",
+    "image": "images/sun.png"
+  },
+  {
+    "word": "fun",
+    "type": "cvc",
+    "grade_min": "K",
+    "grade_max": "1",
+    "audio_segmented": "audio/words/fun_seg.mp3",
+    "audio_blended": "audio/words/fun_blend.mp3",
+    "image": "images/fun.png"
+  }
+]

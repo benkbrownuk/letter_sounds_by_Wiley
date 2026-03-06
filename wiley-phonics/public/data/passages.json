@@ -1,0 +1,154 @@
+[
+  {
+    "id": "p1_g2",
+    "title": "The Big Dog",
+    "grade_min": "2",
+    "grade_max": "3",
+    "text": "The dog ran down the hill. He saw a cat by the tree.",
+    "target_wcpm": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Where did the dog run?",
+        "options": ["Down the hill", "Into the house", "Across the road"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "p2_g1",
+    "title": "A Cat and a Rat",
+    "grade_min": "1",
+    "grade_max": "2",
+    "text": "A cat sat on a mat. A rat ran past the cat. The cat did not catch the rat.",
+    "target_wcpm": 50,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What was the cat sitting on?",
+        "options": ["A mat", "A bed", "A chair"],
+        "answer": 0
+      },
+      {
+        "id": "q2",
+        "question": "Did the cat catch the rat?",
+        "options": ["Yes", "No", "Maybe"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "p3_g2",
+    "title": "The Red Fish",
+    "grade_min": "2",
+    "grade_max": "3",
+    "text": "A red fish swam in the pond. The fish saw a girl by the water. The girl said hello to the fish.",
+    "target_wcpm": 65,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What color was the fish?",
+        "options": ["Green", "Red", "Yellow"],
+        "answer": 1
+      },
+      {
+        "id": "q2",
+        "question": "Where did the fish swim?",
+        "options": ["In a tank", "In the pond", "In the ocean"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "p4_g1",
+    "title": "The Sun",
+    "grade_min": "K",
+    "grade_max": "1",
+    "text": "The sun is hot. The sun is bright. The sun helps us grow.",
+    "target_wcpm": 40,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Is the sun hot?",
+        "options": ["Yes", "No"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "p5_g3",
+    "title": "The Birthday Party",
+    "grade_min": "2",
+    "grade_max": "3",
+    "text": "Sam had a birthday party. His friends came to his house. They played games and ate cake. Sam was very happy.",
+    "target_wcpm": 75,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What did Sam's friends do at the party?",
+        "options": ["Watched TV", "Played games and ate cake", "Did homework"],
+        "answer": 1
+      },
+      {
+        "id": "q2",
+        "question": "How did Sam feel?",
+        "options": ["Sad", "Angry", "Happy"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "p6_g2",
+    "title": "The Little Rabbit",
+    "grade_min": "1",
+    "grade_max": "2",
+    "text": "A little rabbit lived in the woods. It hopped under the trees. It looked for things to eat.",
+    "target_wcpm": 55,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Where did the rabbit live?",
+        "options": ["In a house", "In the woods", "In a barn"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "p7_g3",
+    "title": "The Shopping Trip",
+    "grade_min": "2",
+    "grade_max": "3",
+    "text": "Mom and Ben went to the store. Ben wanted to buy new shoes. Mom helped him pick red ones. They took the shoes home.",
+    "target_wcpm": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Who went shopping with Ben?",
+        "options": ["His sister", "His mom", "His friend"],
+        "answer": 1
+      },
+      {
+        "id": "q2",
+        "question": "What color shoes did Ben get?",
+        "options": ["Blue", "Red", "Black"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "p8_g1",
+    "title": "The Big Tree",
+    "grade_min": "1",
+    "grade_max": "2",
+    "text": "A big tree stood in the park. Birds sat in the tree. Kids played under the tree.",
+    "target_wcpm": 50,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What sat in the tree?",
+        "options": ["Cats", "Birds", "Squirrels"],
+        "answer": 1
+      }
+    ]
+  }
+]
